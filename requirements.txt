@@ -1,0 +1,5 @@
+faker
+numpy
+python-dateutil
+tqdm
+
